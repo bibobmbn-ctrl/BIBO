@@ -1,0 +1,9 @@
+{
+  "name": "bibo-x-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A lightweight public-media viewer for X profiles",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=20"}
+}
